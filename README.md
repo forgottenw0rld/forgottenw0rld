@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi 👋
 
-<!--
-**forgottenw0rld/forgottenw0rld** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm learning Python and like making small tools that solve my own problems, mostly around games.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Teammate Bot](https://github.com/forgottenw0rld/teammate-bot)**
+A Telegram bot for finding people to play with: profiles, mutual likes, reports and a moderator panel.
+Python, aiogram, SQLite
+
+**[Steam Comment Manager](https://github.com/forgottenw0rld/steam-comment-manager)**
+A console program that keeps track of Steam profile comments and helps to answer them.
+Python, Playwright
